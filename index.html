@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Moscavo Bakery | Padaria e cafeteria em Goiânia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Albert+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--g:#16302a;--g2:#1f4036;--sage:#9aa77b;--cream:#f3ecdc;--ink:#14231e;--gold:#d9b25f;--m:22px}
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.55 'Albert Sans',sans-serif}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Bodoni Moda',serif;font-weight:700;line-height:1.02;margin:0}
+a{color:inherit}
+.wrap{padding:0 var(--m);max-width:1180px;margin:0 auto}
+sec,section{display:block}
+.btn{display:inline-block;padding:15px 24px;font-weight:700;text-decoration:none;background:var(--gold);color:var(--g);border-radius:2px;letter-spacing:.02em}
+.btn.o{background:transparent;color:var(--cream);border:1.5px solid var(--cream)}
+.rot{font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;margin:0 0 14px}
+.dk .rot{color:var(--gold)} .lt .rot{color:#4d5f2c}
+nav{position:sticky;top:0;z-index:20;background:var(--g);color:var(--cream);display:flex;justify-content:space-between;align-items:center;padding:12px var(--m)}
+nav b{font-family:'Bodoni Moda',serif;font-size:22px;letter-spacing:.06em}
+nav a.btn{padding:9px 16px;font-size:14px}
+.top{background:var(--g);color:var(--cream);padding:0 0 56px}
+.top .ph{aspect-ratio:4/3;overflow:hidden;position:relative}
+.top .ph img{width:100%;height:100%;object-fit:cover}
+.top .tx{padding:34px var(--m) 0;max-width:1180px;margin:0 auto}
+.top h1{font-size:clamp(46px,13vw,104px);font-style:normal}
+.top h1 em{color:var(--gold);font-style:italic;font-weight:500}
+.top p{max-width:34em;margin:20px 0 28px;color:#dcd6c2}
+.bt{display:flex;gap:14px;flex-wrap:wrap}
+.faixa{background:var(--sage);color:var(--g);padding:20px var(--m);display:flex;gap:10px 30px;flex-wrap:wrap;justify-content:center;font-weight:700;text-align:center}
+.faixa span b{font-family:'Bodoni Moda',serif;font-size:26px;margin-right:6px}
+.vit{padding:72px 0 40px}
+.vit h2{font-size:clamp(36px,9vw,64px);margin-bottom:12px}
+.vit .intro{max-width:32em;margin:0 0 34px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:34px}
+.it{min-width:0}
+.it .pic{aspect-ratio:4/5;overflow:hidden;background:#d8cfb6}
+.it .pic img{width:100%;height:100%;object-fit:cover}
+.it h3{font-size:30px;margin:16px 0 6px}
+.it p{margin:0 0 14px;color:#3a463f}
+.it a{font-weight:700;color:var(--g);border-bottom:2px solid var(--gold);text-decoration:none;padding-bottom:2px}
+.frase{background:var(--g2);color:var(--cream);padding:86px var(--m);text-align:center}
+.frase p{font-family:'Bodoni Moda',serif;font-size:clamp(30px,8vw,62px);line-height:1.12;max-width:15em;margin:0 auto;font-style:italic}
+.casa{padding:72px 0;background:var(--cream)}
+.casa h2{font-size:clamp(34px,8vw,58px);margin-bottom:18px}
+.casa .fo{display:grid;gap:16px;margin-top:30px}
+.casa .fo .pic{aspect-ratio:4/3;overflow:hidden}.casa .fo .pic.v{aspect-ratio:3/4}
+.casa .fo img{width:100%;height:100%;object-fit:cover}
+.gal{background:var(--g);color:var(--cream);padding:72px 0}
+.gal h2{font-size:clamp(34px,8vw,58px);margin-bottom:28px}
+.gg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gg .pic{aspect-ratio:3/4;overflow:hidden}.gg .pic.w{grid-column:span 2;aspect-ratio:16/10}
+.gg img{width:100%;height:100%;object-fit:cover}
+.dep{padding:80px 0;background:var(--sage);color:var(--g)}
+.dep .rot{color:var(--g)!important}
+.dep h2{font-size:clamp(32px,8vw,54px);margin-bottom:26px}
+.dep blockquote{margin:0;background:var(--cream);padding:34px 28px;font-family:'Bodoni Moda',serif;font-size:22px;line-height:1.4}
+.dep cite{display:block;margin-top:20px;font-family:'Albert Sans',sans-serif;font-style:normal;font-size:15px;font-weight:700}
+.pas{padding:72px 0;background:var(--cream)}
+.pas h2{font-size:clamp(34px,8vw,56px);margin-bottom:26px}
+.pas ol{list-style:none;margin:0;padding:0;display:grid;gap:22px;counter-reset:n}
+.pas li{counter-increment:n;border-top:2px solid var(--g);padding-top:14px}
+.pas li::before{content:"0" counter(n);font-family:'Bodoni Moda',serif;font-size:44px;color:#6d7e45;display:block;line-height:1}
+.pas li b{display:block;font-size:20px;margin:6px 0 2px}
+.ped{background:var(--g);color:var(--cream);padding:76px 0}
+.ped h2{font-size:clamp(34px,8vw,56px);margin-bottom:22px}
+.ped fieldset{border:0;padding:0;margin:0 0 20px;display:grid;gap:10px}
+.ped legend{font-weight:700;margin-bottom:12px;padding:0}
+.ped label{display:block}
+.ped fieldset label{border:1.5px solid #4e6a5e;padding:14px 16px;cursor:pointer}
+.ped input[type=checkbox]{margin-right:10px;accent-color:var(--gold)}
+.ped fieldset label:has(input[type=checkbox]:checked){background:var(--gold);color:var(--g);border-color:var(--gold);font-weight:700}
+.ped label:has(:focus-visible){outline:3px solid #fff;outline-offset:2px}
+.ped input[type=text]{width:100%;padding:14px;margin:8px 0 18px;border:0;font:inherit}
+.ped [data-msg]{background:#0e211c;padding:16px;border-left:4px solid var(--gold);margin:0 0 20px}
+.duv{padding:72px 0;background:var(--cream)}
+.duv h2{font-size:clamp(34px,8vw,56px);margin-bottom:24px}
+details{border-top:2px solid var(--g);padding:18px 0}
+details:last-of-type{border-bottom:2px solid var(--g)}
+summary{font-weight:700;font-size:19px;cursor:pointer}
+details p{margin:10px 0 0}
+.hor{background:var(--g2);color:var(--cream);padding:72px 0 120px}
+.hor h2{font-size:clamp(34px,8vw,56px);margin-bottom:22px}
+.hor table{border-collapse:collapse;width:100%;max-width:520px;margin-bottom:26px}
+.hor td{padding:10px 0;border-bottom:1px solid #4e6a5e}.hor td:last-child{text-align:right}
+.hor .end{margin:0 0 22px}
+.fx{position:fixed;left:14px;right:14px;bottom:14px;z-index:30;text-align:center;transform:translateY(170%);transition:transform .3s}
+.fx.on{transform:none}
+@media(min-width:800px){
+ .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;padding:0;min-height:calc(100vh - 62px)}
+ .top .ph{aspect-ratio:auto;order:2;height:100%}
+ .top .tx{padding:60px 5vw;align-self:center;max-width:none;margin:0}
+ .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .casa .fo{grid-template-columns:2fr 1fr}
+ .gg{grid-template-columns:repeat(4,minmax(0,1fr))}.gg .pic.w{grid-column:span 2}
+ .pas ol{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .fx{display:none}
+}
+</style></head><body>
+<nav><b>MOSCAVO</b><a class="btn" data-btn data-botao-topo href="#pedido">Pedir</a></nav>
+<header class="top dk">
+ <div class="ph"><img src="img/croissants.jpg" alt="Croissants e folhados na vitrine da Moscavo" width="1200" height="800" fetchpriority="high"></div>
+ <div class="tx">
+  <p class="rot" data-abre="0">Padaria e cafeteria · Setor Bueno</p>
+  <h1 data-abre="1">Baking <em>in</em> reverence</h1>
+  <p data-abre="2">Croissants, pães de fermentação, waffles, shakes e muffins, em Goiânia. Escolha o que vai hoje e mande o pedido direto no WhatsApp.</p>
+  <div class="bt" data-cta-topo data-abre="3"><a class="btn" data-btn href="#pedido">Monte seu pedido</a><a class="btn o" data-btn href="#vitrine">Ver a vitrine</a></div>
+ </div>
+</header>
+<div class="faixa"><span><b>4,5</b>nota no Google</span><span><b>870</b>avaliações</span><span>R. T-38, Setor Bueno</span></div>
+
+<section class="vit lt" id="vitrine"><div class="wrap">
+ <p class="rot">A vitrine</p><h2>O que sai do forno</h2>
+ <p class="intro">Seis jeitos de começar a manhã ou fechar a tarde. Toque no que você quer e o pedido já vai escrito.</p>
+ <div class="grid">
+  <article class="it" data-entra="sobe"><div class="pic"><img src="img/pao.jpg" alt="Pão de fermentação" width="1200" height="800" loading="lazy"></div><h3>Pão de fermentação</h3><p>Para levar para casa e abrir a mesa do café.</p><a data-btn href="#pedido" data-add="pães">Pedir pães</a></article>
+  <article class="it"><div class="pic"><img src="img/folhado.jpg" alt="Croissants e folhados" width="1200" height="900" loading="lazy"></div><h3>Croissants e folhados</h3><p>Para o café da manhã ou o lanche de quem não resiste à vitrine.</p><a data-btn href="#pedido" data-add="croissants e folhados">Pedir croissants</a></article>
+  <article class="it"><div class="pic"><img src="img/waffle.jpg" alt="Waffle com calda de chocolate" width="1200" height="700" loading="lazy"></div><h3>Waffle</h3><p>Com calda de chocolate, para dividir na mesa ou comer sozinho.</p><a data-btn href="#pedido" data-add="waffle">Pedir waffle</a></article>
+  <article class="it"><div class="pic"><img src="img/shake.jpg" alt="Shakes" width="800" height="900" loading="lazy"></div><h3>Shakes</h3><p>Gelados, para a tarde quente de Goiânia.</p><a data-btn href="#pedido" data-add="shake">Pedir shake</a></article>
+  <article class="it"><div class="pic"><img src="img/muffin1.jpg" alt="Muffins" width="900" height="900" loading="lazy"></div><h3>Muffins</h3><p>Saem da assadeira e vão direto para o balcão.</p><a data-btn href="#pedido" data-add="muffins">Pedir muffins</a></article>
+  <article class="it"><div class="pic"><img src="img/doces.jpg" alt="Doces da casa" width="800" height="900" loading="lazy"></div><h3>Doces para o café</h3><p>Uma sobremesa ao lado do espresso fecha a visita.</p><a data-btn href="#pedido" data-add="doces">Pedir doces</a></article>
+ </div>
+</div></section>
+
+<section class="frase"><p data-palavras>Entre para um café e saia com uma sacola de pães.</p></section>
+
+<section class="casa lt"><div class="wrap">
+ <p class="rot">A casa</p><h2>Fica no Setor Bueno</h2>
+ <p>Rua T-38, nº 61, em Goiânia. Venha de terça a sábado das 8h às 19h30, ou de segunda das 10h às 18h30. Quem passou por lá elogia o atendimento e o café.</p>
+ <div class="fo"><div class="pic" data-entra="foto"><img src="img/fachada.jpg" alt="Fachada da Moscavo" width="1200" height="800" loading="lazy"></div><div class="pic v"><img src="img/fachada2.jpg" alt="Entrada da Moscavo" width="900" height="1200" loading="lazy"></div></div>
+</div></section>
+
+<section class="gal dk"><div class="wrap">
+ <p class="rot">Galeria</p><h2>Da vitrine para a mesa</h2>
+ <div class="gg">
+  <div class="pic w"><img src="img/vitrine.jpg" alt="Vitrine de pães e folhados" width="1200" height="750" loading="lazy"></div>
+  <div class="pic"><img src="img/pao2.jpg" alt="Pão de fermentação" width="900" height="1000" loading="lazy"></div>
+  <div class="pic"><img src="img/muffins.jpg" alt="Muffins na assadeira" width="1200" height="900" loading="lazy"></div>
+  <div class="pic"><img src="img/croissants.jpg" alt="Croissants" width="1200" height="800" loading="lazy"></div>
+  <div class="pic"><img src="img/waffle.jpg" alt="Waffle" width="1200" height="800" loading="lazy"></div>
+  <div class="pic"><img src="img/shake.jpg" alt="Shakes" width="800" height="900" loading="lazy"></div>
+  <div class="pic"><img src="img/medalhao.jpg" alt="Medalhão da fachada" width="600" height="800" loading="lazy"></div>
+ </div>
+</div></section>
+
+<section class="dep lt"><div class="wrap">
+ <p class="rot">Quem deu 5 estrelas</p><h2>O que dizem no Google</h2>
+ <blockquote>Local muito acochegante, atendimento de primeira, e o croissant que comi estava simplesmente sensacional, o mais macio q deliciei na vida! E os chocolates, sem comentários, de tão deliciosos, de uma delicadeza, de apreciar de olhos fechados! Com certeza voltarei muito mais vezes!!!!<cite>Elaine S., no Google</cite></blockquote>
+</div></section>
+
+<section class="pas lt"><div class="wrap">
+ <p class="rot">Como pedir</p><h2>Três passos</h2>
+ <ol><li><b>Escolha</b>Marque o que você quer no formulário abaixo.</li><li><b>Envie</b>O texto do pedido já vem escrito para o WhatsApp.</li><li><b>Combine</b>A casa responde com valores e como retirar.</li></ol>
+</div></section>
+
+<section class="ped dk" id="pedido"><div class="wrap">
+ <p class="rot">Monte o pedido</p><h2>O que vai hoje?</h2>
+ <form data-pedido="5562984826875" data-oi="Oi, Moscavo! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+  <fieldset><legend>Marque o que você quer</legend>
+   <label><input type="checkbox" value="pães" checked>Pães de fermentação</label>
+   <label><input type="checkbox" value="croissants e folhados">Croissants e folhados</label>
+   <label><input type="checkbox" value="waffle">Waffle</label>
+   <label><input type="checkbox" value="shake">Shake</label>
+   <label><input type="checkbox" value="muffins">Muffins</label>
+   <label><input type="checkbox" value="doces">Doces</label>
+  </fieldset>
+  <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite">Oi, Moscavo! Vim pelo site e quero fazer um pedido.</p>
+  <a class="btn" data-btn data-envia href="https://wa.me/5562984826875" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</div></section>
+
+<section class="duv lt"><div class="wrap">
+ <p class="rot">Dúvidas</p><h2>Antes de pedir</h2>
+ <details><summary>Como faço o pedido?</summary><p>Marque os itens acima e toque em Enviar no WhatsApp. A mensagem já vai pronta.</p></details>
+ <details><summary>Quanto custa?</summary><p>Pergunte no WhatsApp: os valores são passados na conversa.</p></details>
+ <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+ <details><summary>Qual o horário?</summary><p>Segunda das 10h às 18h30. Terça a sábado das 8h às 19h30. Domingo fechado.</p></details>
+ <details><summary>Onde fica?</summary><p>R. T-38, 61, Setor Bueno, Goiânia - GO.</p></details>
+</div></section>
+
+<section class="hor dk"><div class="wrap">
+ <p class="rot">Horário e endereço</p><h2>Venha tomar um café</h2>
+ <table><tr><td>Segunda</td><td>10:00 – 18:30</td></tr><tr><td>Terça a sábado</td><td>08:00 – 19:30</td></tr><tr><td>Domingo</td><td>Fechado</td></tr></table>
+ <p class="end">R. T-38, 61 · Setor Bueno · Goiânia - GO · 74223-042</p>
+ <a class="btn" data-btn href="https://wa.me/5562984826875?text=Oi%2C%20Moscavo!" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+</div></section>
+<a class="btn fx" id="fx" data-btn href="#pedido">Monte seu pedido</a>
+<script>
+(function(){var f=document.getElementById('fx');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s();
+document.querySelectorAll('[data-add]').forEach(function(a){a.addEventListener('click',function(){var v=a.getAttribute('data-add');document.querySelectorAll('.ped input[type=checkbox]').forEach(function(c){c.checked=(c.value===v);c.dispatchEvent(new Event('change',{bubbles:true}))})})})})();
+</script>
+<script src="kit.js" defer></script>
+</body></html>
